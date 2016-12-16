@@ -1,4 +1,3 @@
-#  Supported Platforms and Compilers
 
 Currently Tusas has been developed and tested on Mac OS X 10.9.4 and various Linux, using GCC 4.9.1.
 
