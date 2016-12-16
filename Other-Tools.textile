@@ -1,0 +1,12 @@
+h1. Other Tools
+
+h2. Cubit
+
+Cubit is used to construct the underlying ExodusII mesh.  Contact cnewman@lanl.gov for a copy of Cubit.
+Information on Cubit can be found at: "https://cubit.sandia.gov/":https://cubit.sandia.gov/
+
+h2. Paraview
+
+Paraview is one of the tools that can be used to visualize results.
+Information on Paraview can be found at: "http://www.paraview.org/":http://www.paraview.org/
+Paraview can be downloaded at: "http://www.paraview.org/download/":http://www.paraview.org/download/
