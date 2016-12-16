@@ -37,12 +37,12 @@ Installation of Trilinos is basically as follows:
 <pre>$ gunzip trilinos-11.12.1-Source.tar.gz
 $ tar -xvf trilinos-11.12.1-Source.tar</pre>
 # Replace the file @trilinos-11.12.1-Source/packages/nox/src-thyra/NOX_Thyra_Group.C@ with [[NOX_Thyra_Group.C]]
-# Replace the file @trilinos-11.12.1-Source/packages/seacas/applications/nem_slice/elb_main.C@ with attachment:elb_main.C
+# Replace the file @trilinos-11.12.1-Source/packages/seacas/applications/nem_slice/elb_main.C@ with [[elb_main.C]]
 # Create a build directory from any location you would like.  Typically it is a sub-directory of the Trilinos base source directory.
 <pre>$ cd trilinos-11.12.1-Source
 $ mkdir GCC_4_9_2_MPI_OMP_OPT
 $ cd GCC_4_9_2_MPI_OMP_OPT</pre>
-# Download and edit the attachment:do-configure script into this directory. The critical step is creation of and proper editing of the attachment:do-configure script. The script needs to be edited to reflect your environment in the following places:
+# Download and edit the [[do-configure]] script into this directory. The critical step is creation of and proper editing of the attachment:do-configure script. The script needs to be edited to reflect your environment in the following places:
 ## Path to MPI: the line @-D MPI_BASE_DIR:PATH="/usr/local/gcc/4.9.1/openmpi-1.8.3" \@ must be edited to reflect your MPI installation.
 ## Path to install Trilinos library: the line @-D CMAKE_INSTALL_PREFIX:PATH=/Users/cnewman/src/trilinos-11.12.1-Source/GCC_4_9_2_MPI_OMP_OPT \@ must point to where you want to install the Trilinos library.
 ## Path to Trilinos source: the last line @/Users/cnewman/src/trilinos-11.12.1-Source@ must be edited to point to the Trilinos source directory.
