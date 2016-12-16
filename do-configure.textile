@@ -1,3 +1,5 @@
+h1. Make sure to save as @do-configure@
+
 <pre>
 EXTRA_ARGS=$@
 cmake \
