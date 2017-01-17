@@ -11,7 +11,7 @@ h2. Running Tusas
 
 <pre>
 $ ~/work/tusas/trunk
-$ ./tusas.x --input-file=tusas.xml
+$ ./tusas --input-file=tusas.xml
 </pre>
 
 h2. Input files
