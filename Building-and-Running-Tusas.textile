@@ -51,7 +51,10 @@ h1. Documentation
 
 h2. Building documentation
 
-Building the documentation requires doxygen 1.8.12 and graphviz-2.40.
+Building the Tusas documentation currently requires doxygen 1.8.12:
+"http://www.stack.nl/~dimitri/doxygen/download.html":http://www.stack.nl/~dimitri/doxygen/download.html
+and graphviz-2.40:
+"http://www.graphviz.org/Download..php":http://www.graphviz.org/Download..php
 To build the doxygen generated documentation, change to the @doc@ directory, execute:
 <pre>$ cmake .
 $ make doc</pre>
