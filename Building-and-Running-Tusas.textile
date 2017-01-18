@@ -49,9 +49,10 @@ h2. [[Issues on LANL HPC Machines]]
 
 h1. Documentation
 
-h2. Building doxygen documentation
+h2. Building documentation
+
 Building the documentation requires doxygen 1.8.12 and graphviz-2.40.
-To build the doxygen documentation, change to the @doc@ directory, execute:
+To build the doxygen generated documentation, change to the @doc@ directory, execute:
 <pre>$ cmake .
 $ make doc</pre>
 The doxygen generated files will be located at @doc/html/index.html@.
