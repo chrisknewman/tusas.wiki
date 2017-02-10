@@ -7,6 +7,12 @@ Here, we are inside the @trunk@ directory. As you enter the CMake command to bui
 $ make</pre>
 If any mistakes are made with this CMake command, make sure to delete @CMakeCache.txt@, @CMakeFiles@, @Makefile@, and @cmake_install.cmake@, to be sure that the corrected commands may go through properly.
 
+h2. Building Tusas with full OpenMP support 
+
+The process described above builds Tusas with limited OpenMP support. The default is loop level parallelization. To build with OpenMP enabled residual and Jacobian fills, configure Tusas as follows:
+<pre>$ cmake -DTRILINOS_DIR=/Users/cnewman/src/trilinos-12.6.4-Source/GCC_6_2_0_MPI_OMP_OPT/ -DTUSAS_CXX_FLAGS=-DTUSAS_COLOR .</pre>
+Note that many tests will currently fail in this configuaration.
+
 h2. Running Tusas
 
 <pre>
