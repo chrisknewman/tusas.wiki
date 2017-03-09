@@ -9,7 +9,7 @@ Most tests fail on the head node as there is no access to mpi. Most tests fail o
 <pre>$ ctest -R Par</pre>to run only parallel tests. At this time, *PhaseHeatQuadPar* diffs significantly. This is being investigated.
 
 
-Similarly, to build against Inel MKL:
+Similarly, to build against Intel MKL:
 <pre>$ cmake -DTRILINOS_DIR=/lustre/scratch2/yellow/cnewman/trilinos-12.6.4-Source/GCC_5_3_0_MPI_OMP_OPT/ -DTUSAS_CXX_FLAGS="-DTUSAS_HAVE_MKL" .</pre>
 
 For help with this and issues on other platforms contact cnewman@lanl.gov.
