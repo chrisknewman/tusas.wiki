@@ -39,6 +39,14 @@ h1. Testing Tusas
 
 We utilize CTest, a testing tool that is distributed with CMake. All tests are created and run from within @Test@, which is a subdirectory of @trunk@. 
 
+h2. Configuring Testing
+
+Inside the Test directory:
+<pre>$ cmake -DTRILINOS_DIR:STRING=/Users/cnewman/src/trilinos-12.6.4-Source/GCC_6_2_0_MPI_OMP_OPT/ .</pre>
+
+Note that if the Tusas executable was built in a directory other than the source directory, testing must be configured with the @PATH_TO_TUSAS@ flag as follows:
+<pre>$ cmake -DTRILINOS_DIR:STRING=/Users/cnewman/src/trilinos-12.6.4-Source/GCC_6_2_0_MPI_OMP_OPT/ -DPATH_TO_TUSAS:STRING=/Users/cnewman/work/tusas_git/tusas/BUILD/.</pre>
+
 h2. Running Tests
 
 From within the @Test@ directory, you can run the testing suite as follows
