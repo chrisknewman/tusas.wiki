@@ -25,8 +25,7 @@ Tusas requires boost.  We currently use 1.56.0.
 
 h2. Trilinos
 
-Currently Tusas is being linked against *Trilinos 12.6.4*. 
-Trilinos 12.6.4 can be downloaded from:
+Currently Tusas is being linked against *Trilinos 12.6.4*. Trilinos 12.6.4 can be downloaded from:
 "http://trilinos.org/download/previous-releases/download-12-6/":http://trilinos.org/download/previous-releases/download-12-6/
 Detailed building instructions can be found here:
 "http://trilinos.org/oldsite/Trilinos10CMakeQuickstart.txt":http://trilinos.org/oldsite/Trilinos10CMakeQuickstart.txt
