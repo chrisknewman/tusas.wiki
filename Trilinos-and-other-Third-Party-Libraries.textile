@@ -52,5 +52,5 @@ $ cd GCC_4_9_2_MPI_OMP_OPT</pre>
 <pre>$ make
 $ make install</pre>
 
-h2. [[Issues on LANL HPC Machines]]
+h2. [[Issues on LANL HPC Machines (or building with ACML or MKL)]]
 
