@@ -25,27 +25,27 @@ Tusas requires boost.  We currently use 1.56.0.
 
 h2. Trilinos
 
-Currently Tusas is being linked against *Trilinos 11.12.1*. At this time Tusas is being tested and seems to work with *Trilinos 12.6.4*.
-Trilinos 11.12.1 can be downloaded from:
-"http://trilinos.org/download/previous-releases/download-11-12/":http://trilinos.org/download/previous-releases/download-11-12/
+Currently Tusas is being linked against *Trilinos 12.6.4*. 
+Trilinos 12.6.4 can be downloaded from:
+"http://trilinos.org/download/previous-releases/download-12-6/":http://trilinos.org/download/previous-releases/download-12-6/
 Detailed building instructions can be found here:
 "http://trilinos.org/oldsite/Trilinos10CMakeQuickstart.txt":http://trilinos.org/oldsite/Trilinos10CMakeQuickstart.txt
 
 Installation of Trilinos is basically as follows:
 
-# Unpack @trilinos-11.12.1-Source.tar.gz@ into a directory of your choosing:
-<pre>$ gunzip trilinos-11.12.1-Source.tar.gz
-$ tar -xvf trilinos-11.12.1-Source.tar</pre>
-# Replace the file @trilinos-11.12.1-Source/packages/nox/src-thyra/NOX_Thyra_Group.C@ with [[NOX_Thyra_Group.C]]
-# Replace the file @trilinos-11.12.1-Source/packages/seacas/applications/nem_slice/elb_main.C@ with [[elb_main.C]]
+# Unpack @trilinos-12.6.4-Source.tar.gz@ into a directory of your choosing:
+<pre>$ gunzip trilinos-12.6.4-Source.tar.gz
+$ tar -xvf trilinos-12.6.4-Source.tar</pre>
+# Replace the file @trilinos-12.6.4-Source/packages/nox/src-thyra/NOX_Thyra_Group.C@ with [[NOX_Thyra_Group.C]]
+# Replace the file @trilinos-12.6.4-Source/packages/seacas/applications/nem_slice/elb_main.C@ with [[elb_main.C]]
 # Create a build directory from any location you would like.  Typically it is a sub-directory of the Trilinos base source directory.
-<pre>$ cd trilinos-11.12.1-Source
+<pre>$ cd trilinos-12.6.4-Source
 $ mkdir GCC_4_9_2_MPI_OMP_OPT
 $ cd GCC_4_9_2_MPI_OMP_OPT</pre>
 # Download and edit the [[do-configure]] script into this directory. The critical step is creation of and proper editing of the [[do-configure]] script. The script needs to be edited to reflect your environment in the following places:
 ## Path to MPI: the line @-D MPI_BASE_DIR:PATH="/usr/local/gcc/4.9.1/openmpi-1.8.3" \@ must be edited to reflect your MPI installation.
-## Path to install Trilinos library: the line @-D CMAKE_INSTALL_PREFIX:PATH=/Users/cnewman/src/trilinos-11.12.1-Source/GCC_4_9_2_MPI_OMP_OPT \@ must point to where you want to install the Trilinos library.
-## Path to Trilinos source: the last line @/Users/cnewman/src/trilinos-11.12.1-Source@ must be edited to point to the Trilinos source directory.
+## Path to install Trilinos library: the line @-D CMAKE_INSTALL_PREFIX:PATH=/Users/cnewman/src/trilinos-12.6.4-Source/GCC_4_9_2_MPI_OMP_OPT \@ must point to where you want to install the Trilinos library.
+## Path to Trilinos source: the last line @/Users/cnewman/src/trilinos-12.6.4-Source@ must be edited to point to the Trilinos source directory.
 ## The line @-D CMAKE_BUILD_TYPE:STRING=RELEASE \@ tells CMake to build an optimized version of Trilinos. To build a debug version, change this line to @-D CMAKE_BUILD_TYPE:STRING=DEBUG \@
 # Execute the do-configure script to invoke CMAKE:
 <pre>$ ./do-configure</pre>
