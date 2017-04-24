@@ -59,7 +59,7 @@ This will show the results of only the tests that failed in the last execution o
 # <pre>$ ctest -R MyTest</pre>This will show the results of only the tests that contain the phrase "MyTest" in their title.
 # <pre>$ ctest --help </pre> For more @ctest@ information.
 
-h2. [[Issues on LANL HPC Machines]]
+h2. [[Issues on LANL HPC Machines (or building with ACML or MKL)]]
 
 h1. Documentation
 
