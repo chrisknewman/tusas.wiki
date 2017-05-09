@@ -1,11 +1,11 @@
 h2. CMake
 
-Trilinos requires at least version 2.8 of CMake, we have been successful using CMake 3.0.2. 
+Trilinos requires at least version 2.8 of CMake, we have been successful using CMake 3.6.2. 
 "http://www.cmake.org/cmake/resources/software.html":http://www.cmake.org/cmake/resources/software.html
 
 h2. MPI
 
-Tusas and Trilinos require MPI.  We currently use Open MPI 1.8.3.
+Tusas and Trilinos require MPI version 1.8.3.  We currently use Open MPI 2.0.1.
 "http://www.open-mpi.org/software/ompi/v1.8/downloads/openmpi-1.8.3.tar.gz":http://www.open-mpi.org/software/ompi/v1.8/downloads/openmpi-1.8.3.tar.gz
 
 h2. HDF5
