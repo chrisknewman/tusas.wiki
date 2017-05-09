@@ -1,2 +1,2 @@
 
-Currently Tusas has been developed and tested on Mac OS X 10.10.5 using GCC 4.9.2. We currently use GCC 6.2.0 on OS X and GCC 5.3.0 and Intel 17.0.1 on various LINUX.
+Currently Tusas has been developed and tested on Mac OS X 10.10.5 using GCC 4.9.2. We currently use GCC 6.2.0 on OS X and GCC 5.3.0 or Intel 17.0.1 on various LINUX.
