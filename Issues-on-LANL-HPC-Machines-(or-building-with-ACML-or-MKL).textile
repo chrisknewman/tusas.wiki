@@ -12,4 +12,6 @@ Most tests fail on the head node as there is no access to mpi. Most tests fail o
 Similarly, to build against Intel MKL:
 <pre>$ cmake -DTRILINOS_DIR=/lustre/scratch2/yellow/cnewman/trilinos-12.6.4-Source/GCC_5_3_0_MPI_OMP_OPT/ -DTUSAS_CXX_FLAGS="-DTUSAS_HAVE_MKL" .</pre>
 
+*This approach assumes Trilinos was built with Intel + MKL with a similar do-configure file.*
+
 For help with this and issues on other platforms contact cnewman@lanl.gov.
