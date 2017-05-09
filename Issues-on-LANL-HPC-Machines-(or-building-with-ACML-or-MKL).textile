@@ -1,4 +1,4 @@
-There is a major issue on LANL HPC machines in that there is no working CLapack installed. CLapack is required for the error estimator and gradient recovery capabilities in Tusas. Currently a fix on pinto requires two steps: 
+Tusas has been tested and is known to work on the LANL HPC machines Pinto and Moonlight. There is a major issue in that there is no working CLapack installed. CLapack is required for the error estimator and gradient recovery capabilities in Tusas. Currently a fix on pinto requires two steps: 
 
 1. Configure Trilinos with the ACML enabled [[do-configure-acml]] script.
 
