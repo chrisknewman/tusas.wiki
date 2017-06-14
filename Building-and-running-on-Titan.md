@@ -3,7 +3,7 @@
 
 
 ## Modules
-<pre> $ module swap PrgEnv-pgi PrgEnv-gnu;module load cray-trilinos/12.6.3.0;module load acml;module load boost;module load cmake;module load cray-tpsl;module load cray-netcdf</pre>
+<pre> $ module swap PrgEnv-pgi PrgEnv-gnu;module load cray-trilinos/12.8.1.0;module load acml;module load boost;module load cmake;module load cray-tpsl;module load cray-netcdf</pre>
 
 ## CMake
 For now comment out lines 78 - 80 of CMakeLists.txt (need to make this more portable):
@@ -14,5 +14,5 @@ For now comment out lines 78 - 80 of CMakeLists.txt (need to make this more port
 </pre>
 and
 <pre>
-cmake -DTRILINOS_DIR:string=/opt/cray/trilinos/12.6.3.0/GNU/4.9/x86_64/ -DTUSAS_CXX_FLAGS='-DTUSAS_HAVE_ACML' .
+cmake -DTRILINOS_DIR:string=/opt/cray/trilinos/12.8.1.0/GNU/4.9/x86_64/ -DTUSAS_CXX_FLAGS='-DTUSAS_HAVE_ACML' .
 </pre>
