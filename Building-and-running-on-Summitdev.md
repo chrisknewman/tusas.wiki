@@ -1,7 +1,7 @@
 ## ORNL help:
 [https://www.olcf.ornl.gov/support/](https://www.olcf.ornl.gov/support/)
 
-## Right now, 6-28-17 the trilinos module is built with mpixlC, mpixlc and xlf90; and has an empty bin directory (ie no seacas binaries).  Path forward is probably to build a local trilinos with gcc?
+## Right now, 6-28-17, the trilinos module is built with mpixlC, mpixlc and xlf90; and has an empty bin directory (ie no seacas binaries).  Path forward is probably to build a local trilinos with gcc?
 
 ## Need to login to home first:
 <pre>$ ssh home.ccs.ornl.gov
