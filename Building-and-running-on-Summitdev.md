@@ -1,15 +1,17 @@
 ## ORNL help:
 [https://www.olcf.ornl.gov/support/](https://www.olcf.ornl.gov/support/)
 
+## Right now, 6-28-17 the trilinos module is built with mpixlC, mpixlc and xlf90; and has an empty bin directory (ie no seacas binaries).  Path forward is probably to build a local trilinos with gcc?
+
 ## Need to login to home first:
 <pre>$ ssh home.ccs.ornl.gov
 $ ssh summitdev</pre>
 
 
-## Modules
+## Modules - need edits
 <pre> $ module swap PrgEnv-pgi PrgEnv-gnu;module load cray-trilinos/12.8.1.0;module load acml;module load boost;module load cmake3;module load cray-tpsl;module load cray-netcdf</pre>
 
-## CMake
+## CMake - need edits
 For now comment out lines 78 - 80 of CMakeLists.txt (need to make this more portable):
 <pre>
 #INCLUDE_DIRECTORIES( ${Trilinos_INCLUDE_DIRS} )
