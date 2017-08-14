@@ -26,6 +26,11 @@ pn1512687:~/work/tusas_git/Test$ ctest
 
 3. Run the coverage tool:
 <pre>
+pn1512687:~/work/tusas_git$ lcov -b . -c -d ./CMakeFiles/tusas.dir -o coverage.run
+</pre>
+
+4. Filter the coverage tool:
+<pre>
 pn1512687:~/work/tusas_git$ lcov -e coverage.run /Users/cnewman/work/tusas_git/basis/* /Users/cnewman/work/tusas_git/error_estimator/* /Users/cnewman/work/tusas_git/input/* \
 > /Users/cnewman/work/tusas_git/mesh/* /Users/cnewman/work/tusas_git/periodic_bc/* /Users/cnewman/work/tusas_git/post_process/* \
 > /Users/cnewman/work/tusas_git/preconditioner/include/preconditioner_def.hpp \
@@ -34,12 +39,12 @@ pn1512687:~/work/tusas_git$ lcov -e coverage.run /Users/cnewman/work/tusas_git/b
 > -o coverage.run.basis
 </pre>
 
-4. Generate the report:
+5. Generate the report:
 <pre>
 pn1512687:~/work/tusas_git$ genhtml -o ./html/ coverage.run.basis 
 </pre>
 
-5. Report lives at:
+6. Report lives at:
 <pre>
 file:///Users/cnewman/work/tusas_git/html/index.html
 </pre>
