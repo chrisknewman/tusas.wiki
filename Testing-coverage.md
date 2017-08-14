@@ -43,3 +43,5 @@ pn1512687:~/work/tusas_git$ genhtml -o ./html/ coverage.run.basis
 <pre>
 file:///Users/cnewman/work/tusas_git/html/index.html
 </pre>
+
+Some helpful information was found at:<pre>http://swarminglogic.com/jotting/2014_05_lcov</pre>
