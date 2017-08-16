@@ -2,9 +2,11 @@ h1. Building and Running Tusas with CMake
 
 h2. Building Tusas
 
-Here, we are inside the @trunk@ directory. As you enter the CMake command to build the tusas executable, the path to your Trilinos download must be provided as TRILINOS_DIR, shown below. 
-<pre>$ cmake -DTRILINOS_DIR:string=/Users/cnewman/src/trilinos-11.12.1-Source/GCC_4_9_2_MPI_OMP_OPT/ .
-$ make</pre>
+Create and cd to a @build@ directory:
+<pre>pn1512687:~/work/tusas_git$ mkdir build;cd build</pre>
+As you enter the CMake command to build the tusas executable, the path to your Trilinos download must be provided as TRILINOS_DIR, shown below. 
+<pre>pn1512687:~/work/tusas_git/build$ cmake -DTRILINOS_DIR:string=/Users/cnewman/src/trilinos-11.12.1-Source/GCC_4_9_2_MPI_OMP_OPT/ ../
+pn1512687:~/work/tusas_git/build$ make</pre>
 If any mistakes are made with this CMake command, make sure to delete @CMakeCache.txt@, @CMakeFiles@, @Makefile@, and @cmake_install.cmake@, to be sure that the corrected commands may go through properly.
 
 h2. Building Tusas with full OpenMP support 
@@ -16,7 +18,6 @@ Note that many tests will diff in this configuration, as the tests were generate
 h2. Running Tusas
 
 <pre>
-$ ~/work/tusas/trunk
 $ ./tusas --input-file=tusas.xml
 </pre>
 
@@ -41,17 +42,13 @@ We utilize CTest, a testing tool that is distributed with CMake. All tests are c
 
 h2. Configuring Testing
 
-Inside the Test directory:
-<pre>$ cmake -DTRILINOS_DIR:STRING=/Users/cnewman/src/trilinos-12.6.4-Source/GCC_6_2_0_MPI_OMP_OPT/ .</pre>
-
-Note that if the Tusas executable was built in a directory other than the source directory, testing must be configured with the @PATH_TO_TUSAS@ flag as follows:
-<pre>$ cmake -DTRILINOS_DIR:STRING=/Users/cnewman/src/trilinos-12.6.4-Source/GCC_6_2_0_MPI_OMP_OPT/ -DPATH_TO_TUSAS:STRING=/Users/cnewman/work/tusas_git/tusas/BUILD/.</pre>
+The build process outlined above configures the @ctest@ testing system.
 
 h2. Running Tests
 
-From within the @Test@ directory, you can run the testing suite as follows
+From within the @build@ directory, you can run the testing suite as follows
 
-<pre>$ ctest</pre>
+<pre>pn1512687:~/work/tusas_git/build$ ctest</pre>
 
 Additionally, you may use these features of @ctest@ to specify certain conditions you may want.
 # <pre>$ ctest --rerun-failed</pre>
