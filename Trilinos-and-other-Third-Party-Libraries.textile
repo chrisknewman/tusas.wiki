@@ -36,7 +36,7 @@ Installation of Trilinos is basically as follows:
 <pre>$ gunzip trilinos-12.6.4-Source.tar.gz
 $ tar -xvf trilinos-12.6.4-Source.tar</pre>
 # Replace the file @trilinos-12.6.4-Source/packages/nox/src-thyra/NOX_Thyra_Group.C@ with [[NOX_Thyra_Group.C]] NOTE this step is only necessary to output solver diagnostics.  
-# Replace the file @trilinos-12.6.4-Source/packages/seacas/applications/nem_slice/elb_main.C@ with [[elb_main.C]] NOTE this step is only necessary to build with OpenMP.  OpenMP is not the default build configuration. See below.
+# Replace the file @trilinos-12.6.4-Source/packages/seacas/applications/nem_slice/elb_main.C@ with [[elb_main.C]] NOTE this step is only necessary to build with OpenMP.  OpenMP is not the default build configuration. See Building Tusas with full OpenMP support
 # Create a build directory from any location you would like.  Typically it is a sub-directory of the Trilinos base source directory.
 <pre>$ cd trilinos-12.6.4-Source
 $ mkdir GCC_4_9_2_MPI_OMP_OPT
