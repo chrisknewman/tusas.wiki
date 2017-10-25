@@ -24,7 +24,10 @@ $ ./tusas --input-file=tusas.xml
 h2. Input files
 
 # An example xml input file is @tusas/trunk/tusas.xml@. Options and default values can be found in the file @tusas/trunk/input/include/ParamNames.h@.
-# The xml file points to a meshfile (in exodusII format). There are example meshfiles in @tusas/trunk/meshes@. Meshfiles can be produced with: http://cubit.sandia.gov Contact *cnewman at lanl.gov* for a copy of cubit.
+# The xml file points to a meshfile (in exodusII format). There are example meshfiles in @tusas/trunk/meshes@. Meshfiles can be produced with: "http://cubit.sandia.gov":http://cubit.sandia.gov Contact *cnewman at lanl.gov* for a copy of cubit.
+# Linear solver options can be found at: "https://trilinos.org/docs/dev/packages/stratimikos/doc/html/classStratimikos_1_1DefaultLinearSolverBuilder.html":https://trilinos.org/docs/dev/packages/stratimikos/doc/html/classStratimikos_1_1DefaultLinearSolverBuilder.html
+# Nonlinear solver options can be found at: "https://trilinos.org/docs/dev/packages/nox/doc/html/parameters.html":https://trilinos.org/docs/dev/packages/nox/doc/html/parameters.html
+# ML options can be found at: "https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwisuJPerYzXAhVLj1QKHZ8SA4cQFggoMAA&url=https%3A%2F%2Ftrilinos.org%2Foldsite%2Fpackages%2Fml%2Fmlguide5.pdf&usg=AOvVaw3vV-77r1zAOsGshZtHXbvC":https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwisuJPerYzXAhVLj1QKHZ8SA4cQFggoMAA&url=https%3A%2F%2Ftrilinos.org%2Foldsite%2Fpackages%2Fml%2Fmlguide5.pdf&usg=AOvVaw3vV-77r1zAOsGshZtHXbvC
 
 h2. Output files
 
