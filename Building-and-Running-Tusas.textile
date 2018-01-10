@@ -9,11 +9,14 @@ As you enter the CMake command to build the tusas executable, the path to your T
 pn1512687:~/work/tusas_git/build$ make</pre>
 If any mistakes are made with this CMake command, make sure to delete @CMakeCache.txt@, @CMakeFiles@, @Makefile@, and @cmake_install.cmake@, to be sure that the corrected commands may go through properly.
 
-h2. Building Tusas with full OpenMP support 
+h2. Building Tusas with full OpenMP support for CPU
 
 The process described above builds Tusas with limited OpenMP support. The default is loop level parallelization. To build with OpenMP enabled residual and Jacobian fills, configure Tusas as follows:
 <pre>$ cmake -DTRILINOS_DIR=/Users/cnewman/src/trilinos-12.6.4-Source/GCC_6_2_0_MPI_OMP_OPT/ -DTUSAS_CXX_FLAGS=-DTUSAS_COLOR_CPU .</pre>
 Note that many tests will diff in this configuration, as the tests were generated with the default configuration.
+
+
+h2. Building Tusas with full OpenMP support for GPU
 
 h2. Running Tusas
 
