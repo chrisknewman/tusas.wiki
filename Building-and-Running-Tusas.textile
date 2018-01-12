@@ -21,6 +21,8 @@ h2. Building Tusas with full OpenMP offloading support for GPU
 Currently OpenMP offloading support for GPU is being tested on @guido.lanl.gov@. To build:
 
 <pre>
+$ export LD_LIBRARY_PATH=/usr/local/cuda-9.0/lib:/home/cnewman/src/install/lib:/home/cnewman/src/install/lib64:$LD_LIBRARY_PATH
+$ export PATH=/home/cnewman/src/install/bin:/usr/local/cuda-9.0/bin:$PATH 
 $ cmake -DTRILINOS_DIR:string=/home/cnewman/src/trilinos-12.6.4-Source/GCC_7_2_0_MPI_OPT/ -DTUSAS_CXX_FLAGS="-DTUSAS_COLOR_GPU -fno-lto -foffload=nvptx-none=-O3" .. 
 </pre>
 
