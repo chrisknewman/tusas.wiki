@@ -1,7 +1,8 @@
 ## ORNL help:
 [https://www.olcf.ornl.gov/support/](https://www.olcf.ornl.gov/support/)
 
-## Right now, 6-28-17, the trilinos module is built with mpixlC, mpixlc and xlf90; and has an empty bin directory (ie no seacas binaries).  Path forward is probably to build a local trilinos with gcc?
+## Hacks:
+Right now there is an issue linking with <pre>clapack.h</pre>; the offending lines are commented out in <pre>error_estimator.cpp</pre>.
 
 ## Need to login to home first, PASSCODE is 6 digit PIN + RSA token:
 <pre>$ ssh home.ccs.ornl.gov
