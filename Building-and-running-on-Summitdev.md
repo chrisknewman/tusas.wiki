@@ -7,6 +7,9 @@
 <pre>$ ssh home.ccs.ornl.gov
 $ ssh summitdev</pre>
 
+## Interative batch job:
+<pre>$ bsub -W 0:02 -nnodes 1 -P CSC249ADSE10 -Is /bin/bash</pre>
+
 
 ## Modules - need edits
 <pre> $ module swap PrgEnv-pgi PrgEnv-gnu;module load cray-trilinos/12.8.1.0;module load acml;module load boost;module load cmake3;module load cray-tpsl;module load cray-netcdf</pre>
