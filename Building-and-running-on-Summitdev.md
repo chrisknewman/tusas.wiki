@@ -3,7 +3,7 @@
 
 ## Right now, 6-28-17, the trilinos module is built with mpixlC, mpixlc and xlf90; and has an empty bin directory (ie no seacas binaries).  Path forward is probably to build a local trilinos with gcc?
 
-## Need to login to home first:
+## Need to login to home first, PASSCODE is 6 digit PIN+RSA token:
 <pre>$ ssh home.ccs.ornl.gov
 $ ssh summitdev</pre>
 
