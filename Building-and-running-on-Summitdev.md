@@ -14,17 +14,16 @@ $ ssh summitdev</pre>
 ## Modules
 <pre> $ module swap xl gcc;module load boost;module load cmake;module load netlib-lapack;module load netcdf;module load hdf5</pre>
 
-## CMake - need edits
+## CMake
 
 <pre>$ cmake -DTRILINOS_DIR:string=/ccs/home/cnewman/src/trilinos-12.6.4-Source/GCC_6_3_1_OPT/ ..</pre>
 
-For now comment out lines 78 - 80 of CMakeLists.txt (need to make this more portable):
-<pre>
-#INCLUDE_DIRECTORIES( ${Trilinos_INCLUDE_DIRS} )
-
-#TARGET_LINK_LIBRARIES( tusas ${Trilinos_LIBRARIES} ${Trilinos_TPL_LIBRARIES} )
-</pre>
-and run
-<pre>
-$cmake -DTRILINOS_DIR:string=/opt/cray/trilinos/12.8.1.0/GNU/4.9/x86_64/ -DTUSAS_CXX_FLAGS='-DTUSAS_HAVE_ACML' .
-</pre>
+## Run in an interactive node with the following script:
+<pre>#!/bin/bash
+jsrun -n 1 rm -rf results.e
+jsrun -n 1 rm -rf decomp
+jsrun -n 1 rm -rf decompscript
+jsrun -n 1 rm -rf nem_spread.inp
+jsrun -n $1 ../../build/tusas --input-file=tusas.xml --writedecomp
+jsrun -n 1 bash decompscript
+jsrun -n $1 ../../build/tusas --input-file=tusas.xml --skipdecomp </pre>
