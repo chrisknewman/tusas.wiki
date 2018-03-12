@@ -15,6 +15,9 @@ $ ssh summitdev</pre>
 <pre> $ module swap xl gcc;module load boost;module load cmake;module load netlib-lapack;module load netcdf;module load hdf5</pre>
 
 ## CMake - need edits
+
+<pre>$ cmake -DTRILINOS_DIR:string=/ccs/home/cnewman/src/trilinos-12.6.4-Source/GCC_6_3_1_OPT/ ..</pre>
+
 For now comment out lines 78 - 80 of CMakeLists.txt (need to make this more portable):
 <pre>
 #INCLUDE_DIRECTORIES( ${Trilinos_INCLUDE_DIRS} )
