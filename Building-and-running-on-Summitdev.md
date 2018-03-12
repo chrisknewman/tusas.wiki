@@ -2,7 +2,7 @@
 [https://www.olcf.ornl.gov/support/](https://www.olcf.ornl.gov/support/)
 
 ## Hacks:
-Right now there is an issue linking with <pre>clapack.h</pre>; the offending lines are commented out in <pre>error_estimator.cpp</pre>.
+Right now there is an issue linking with `clapack.h`; the offending lines are commented out in `error_estimator.cpp`.
 
 ## Need to login to home first, PASSCODE is 6 digit PIN + RSA token:
 <pre>$ ssh home.ccs.ornl.gov
