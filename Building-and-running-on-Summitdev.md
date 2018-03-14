@@ -5,6 +5,7 @@
 
 ## Hacks:
 Right now there is an issue linking with `clapack.h`; the offending lines are commented out in `error_estimator.cpp`.
+Note that in master code one can specify `-DTUSAS_CXX_FLAGS="-DTUSAS_NO_LAPACK"`.
 
 ## Need to login to home first, PASSCODE is 6 digit PIN + RSA token:
 <pre>$ ssh home.ccs.ornl.gov
