@@ -1,5 +1,6 @@
 ## ORNL help:
 [https://www.olcf.ornl.gov/support/](https://www.olcf.ornl.gov/support/)
+[summitdev-quickstart-guide](https://www.olcf.ornl.gov/for-users/system-user-guides/summitdev-quickstart-guide/)
 
 ## Hacks:
 Right now there is an issue linking with `clapack.h`; the offending lines are commented out in `error_estimator.cpp`.
