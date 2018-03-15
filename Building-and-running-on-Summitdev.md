@@ -23,7 +23,7 @@ Project space is: `/lustre/atlas/proj-shared/$PROJECTID`
 
 ## CMake
 
-<pre>$ cmake -DTRILINOS_DIR:string=/ccs/home/cnewman/src/trilinos-12.6.4-Source/GCC_6_3_1_OPT/ ..</pre>
+<pre>$ cmake -DTRILINOS_DIR:string=/lustre/atlas/proj-shared/csc249/cnewman/summitdev/trilinos-12.6.4-Source/GCC_6_3_1_OMP_OPT/ -DTUSAS_CXX_FLAGS="-DTUSAS_COLOR_CPU" ..</pre>
 
 ## Run in an interactive node with the following script:
 <pre>#!/bin/bash
