@@ -34,3 +34,9 @@ jsrun -n 1 rm -rf nem_spread.inp
 jsrun -n $1 ../../build/tusas --input-file=tusas.xml --writedecomp
 jsrun -n 1 bash decompscript
 jsrun -n $1 ../../build/tusas --input-file=tusas.xml --skipdecomp </pre>
+
+## xl
+-bash-4.2$ module load boost
+-bash-4.2$ module load cmake
+-bash-4.2$ module load netcdf
+-bash-4.2$ module load hdf5
