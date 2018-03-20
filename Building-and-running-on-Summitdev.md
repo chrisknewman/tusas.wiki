@@ -40,3 +40,6 @@ jsrun -n $1 ../../build/tusas --input-file=tusas.xml --skipdecomp </pre>
 -bash-4.2$ module load cmake
 -bash-4.2$ module load netcdf
 -bash-4.2$ module load hdf5
+
+## Modules
+<pre> $ module load boost;module load cmake;module load netlib-lapack;module load netcdf;module load hdf5</pre>
