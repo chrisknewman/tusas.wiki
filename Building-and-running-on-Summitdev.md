@@ -18,6 +18,8 @@ $ ssh summitdev</pre>
 <pre>$ alias ls='ls --color';alias ll='ls -laF';export PROJECTID=csc249</pre>
 Project space is: `/lustre/atlas/proj-shared/$PROJECTID`
 
+#GCC
+
 ## Modules
 <pre> $ module swap xl gcc;module load boost/1.66.0;module load cmake;module load netlib-lapack;module load netcdf;module load hdf5</pre>
 
