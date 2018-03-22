@@ -38,12 +38,9 @@ jsrun -n 1 bash decompscript
 jsrun -n $1 ../../build/tusas --input-file=tusas.xml --skipdecomp </pre>
 
 # xl
--bash-4.2$ module load boost
--bash-4.2$ module load cmake
--bash-4.2$ module load netcdf
--bash-4.2$ module load hdf5
 
 ## Modules
 <pre> $ module load boost;module load cmake;module load netlib-lapack;module load netcdf;module load hdf5</pre>
 
+## CMake
 <pre> cmake -DTRILINOS_DIR:string=/lustre/atlas/proj-shared/csc249/cnewman/summitdev/trilinos-12.6.4-Source/IBM/ -DTUSAS_CXX_FLAGS="-DTUSAS_NO_LAPACK" -DCMAKE_C_FLAGS="-qxlcompatmacros" -DCMAKE_CXX_FLAGS="-qxlcompatmacros" ../../</pre>
