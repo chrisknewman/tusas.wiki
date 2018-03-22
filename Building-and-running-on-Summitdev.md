@@ -44,4 +44,4 @@ jsrun -n $1 ../../build/tusas --input-file=tusas.xml --skipdecomp </pre>
 ## Modules
 <pre> $ module load boost;module load cmake;module load netlib-lapack;module load netcdf;module load hdf5</pre>
 
-<pre> cmake -DTRILINOS_DIR:string=/lustre/atlas/proj-shared/csc249/cnewman/summitdev/trilinos-12.6.4-Source/IBM/ -DTUSAS_CXX_FLAGS="-DTUSAS_NO_LAPACK" ../../</pre>
+<pre> cmake -DTRILINOS_DIR:string=/lustre/atlas/proj-shared/csc249/cnewman/summitdev/trilinos-12.6.4-Source/IBM/ -DTUSAS_CXX_FLAGS="-DTUSAS_NO_LAPACK" -DCMAKE_C_FLAGS="-qxlcompatmacros" -DCMAKE_CXX_FLAGS="-qxlcompatmacros" ../../</pre>
