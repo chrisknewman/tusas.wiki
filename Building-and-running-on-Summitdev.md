@@ -38,6 +38,7 @@ jsrun -n 1 bash decompscript
 jsrun -n $1 ../../build/tusas --input-file=tusas.xml --skipdecomp </pre>
 
 # xl
+Maybe we need to use xlc_r instead of xlc?
 
 ## Modules
 <pre> $ module load boost;module load cmake;module load netlib-lapack;module load netcdf;module load hdf5</pre>
