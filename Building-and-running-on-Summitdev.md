@@ -15,7 +15,7 @@ $ ssh summitdev</pre>
 <pre>$ bsub -W 1:00 -nnodes 1 -P CSC249ADSE10 -Is /bin/bash</pre>
 
 ## Some environment hacks:
-<pre>$ alias ls='ls --color';alias ll='ls -laF';export PROJECTID=csc249</pre>
+<pre>$ alias ls='ls --color';alias ll='ls -laF';export PROJECTID=csc249;alias grep="grep --color"</pre>
 Project space is: `/lustre/atlas/proj-shared/$PROJECTID`
 
 # GCC
