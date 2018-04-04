@@ -22,6 +22,7 @@ Project space is: `/lustre/atlas/proj-shared/$PROJECTID`
 
 ## Modules
 <pre> $ module swap xl gcc;module load boost/1.66.0;module load cmake;module load netlib-lapack;module load netcdf;module load hdf5</pre>
+<pre> $ module swap xl gcc/7.1.1-20170802;module load boost/1.66.0;module load cmake;module load netlib-lapack;module load netcdf;module load hdf5</pre>
 
 ## CMake
 
