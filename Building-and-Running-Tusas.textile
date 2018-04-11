@@ -26,6 +26,16 @@ $ export PATH=/home/cnewman/src/install/bin:/usr/local/cuda-9.0/bin:$PATH
 $ cmake -DTRILINOS_DIR:string=/home/cnewman/src/trilinos-12.6.4-Source/GCC_7_2_0_MPI_OPT/ -DTUSAS_CXX_FLAGS="-DTUSAS_COLOR_GPU -fno-lto -foffload=nvptx-none=-O3" .. 
 </pre>
 
+h2. Building with clang/gfortran
+
+To be updated...
+
+We need a section on valgrind and clang address sanitizer.  For clang address sanitizer:
+
+<pre>
+$ cmake -DTRILINOS_DIR:string=/Users/cnewman/src/trilinos-12.6.4-Source/LLVM_6_0_0_MPI_OMP_OPT/ -DTUSAS_CXX_FLAGS="-fsanitize=address -O1 -fno-omit-frame-pointer -g" ../../
+</pre>
+
 h2. Running Tusas
 
 <pre>
