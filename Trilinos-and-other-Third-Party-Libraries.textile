@@ -25,6 +25,8 @@ Tusas requires boost.  We currently use 1.56.0.
 
 h2. Trilinos
 
+*We are testing with Trilinos 12.12.1.  As of 4/17/18 there seems to be a difference in the execution of nem_slice. For now copy nem_slice from Trilinos 12.6.4.*
+
 Currently Tusas is being linked against *Trilinos 12.6.4*. Trilinos 12.6.4 can be downloaded from:
 "http://trilinos.org/download/previous-releases/download-12-6/":http://trilinos.org/download/previous-releases/download-12-6/
 Detailed building instructions can be found here:
