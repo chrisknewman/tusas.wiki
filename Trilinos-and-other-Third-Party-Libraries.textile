@@ -11,7 +11,7 @@ Tusas and Trilinos require MPI version 1.8.3.  We currently use Open MPI 2.0.1.
 h2. HDF5
 
 Tusas and Trilinos require HDF5.  We currently use 1.8.14.
-"https://www.hdfgroup.org/HDF5/release/obtainsrc.html":https://www.hdfgroup.org/HDF5/release/obtainsrc.html
+"https://support.hdfgroup.org/downloads/index.html":https://support.hdfgroup.org/downloads/index.html
 
 h2. NetCDF
 
