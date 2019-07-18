@@ -32,10 +32,9 @@ Detailed building instructions can be found here:
 
 Installation of Trilinos is basically as follows:
 
-# @git clone@ into a directory of your choosing:
-<pre>$ git clone https://github.com/trilinos/Trilinos.git Trilinos.git
-$ git checkout trilinos-release-12-14-branch
-or use the master branch.
+# @git clone@ into a directory of your choosing: *In order to fully utilize the OpenMP and Cuda features of Kokkos use the master branch*
+<pre>$ git clone https://github.com/trilinos/Trilinos.git Trilinos.git</pre>
+
 # *THIS step is no longer necessary* Replace the file @Trilinos.git/packages/nox/src-thyra/NOX_Thyra_Group.C@ with @extras/NOX_Thyra_Group.C@ NOTE this step is only necessary to output solver diagnostics.  
 # *THIS step is no longer necessary* Replace the file @trilinos-12.6.4-Source/packages/seacas/applications/nem_slice/elb_main.C@ with [[elb_main.C]] NOTE this step is only necessary to build with OpenMP.  OpenMP is not the default build configuration. See "Building and Running Tusas":https://github.com/chrisknewman/tusas/wiki/Building-and-Running-Tusas
 # Create a build directory from any location you would like.  Typically it is a sub-directory of the Trilinos base source directory.
