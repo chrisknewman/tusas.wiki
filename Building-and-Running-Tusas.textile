@@ -9,36 +9,6 @@ As you enter the CMake command to build the tusas executable, the path to your T
 pn1512687:~/work/tusas_git/build$ make</pre>
 If any mistakes are made with this CMake command, make sure to delete @CMakeCache.txt@, @CMakeFiles@, @Makefile@, and @cmake_install.cmake@, to be sure that the corrected commands may go through properly.
 
-h2. Building Tusas with full OpenMP support for CPU
-
-The process described above builds Tusas with limited OpenMP support. The default is loop level parallelization. To build with OpenMP enabled residual and Jacobian fills, configure Tusas as follows:
-<pre>$ cmake -DTRILINOS_DIR=/Users/cnewman/src/trilinos-12.6.4-Source/GCC_6_2_0_MPI_OMP_OPT/ -DTUSAS_CXX_FLAGS=-DTUSAS_COLOR_CPU .</pre>
-Note that many tests will diff in this configuration, as the tests were generated with the default configuration.
-
-
-h2. Building Tusas with full OpenMP offloading support for GPU
-
-Currently OpenMP offloading support for GPU is being tested on @guido.lanl.gov@. To build it is necessary to use the build script on guido.  This is due to cmake not knowing about multiple targets at this time.
-
-<pre>/usr/bin/mpicxx -v -DTUSAS_COLOR_GPU -flto -fopenmp -foffload=nvptx-none="-lm" \
--I. -I/home/cnewman/src/trilinos-12.6.4-Source/GCC_7_2_0_MPI_OPT//include -I./mesh/include \
--I./basis/include -I./preconditioner/include -I./timestep/include -I./input/include \
--I./error_estimator/include -I./elem_color/include -I./post_process/include -I./periodic_bc/include \
--I./projection/include -I../src/install/include \
-tusas.cpp basis/basis.cpp mesh/Mesh.C input/ReadInput.cpp elem_color/elem_color.cpp periodic_bc/periodic_bc.cpp \
-post_process/post_process.cpp error_estimator/error_estimator.cpp -o tusas.x \
--L/home/cnewman/src/trilinos-12.6.4-Source/GCC_7_2_0_MPI_OPT//lib \
--lnoxepetra -lnox -lstratimikos -lstratimikosbelos \
--lstratimikosaztecoo -lstratimikosamesos -lstratimikosml -lstratimikosifpack -lifpack2-adapters -lifpack2 \
--lnemesis -lexodus \
--lbelosepetra -lbelos -lml -lifpack -lamesos -laztecoo -lisorropia \
--lthyraepetra -lthyracore -lepetraext -ltpetraext -ltpetrainout -ltpetra \
--ltpetraclassic -lzoltan -lepetra -lrtop \
--lteuchosremainder -lteuchosnumerics -lteuchoscomm -lteuchosparameterlist -lteuchoscore \
--lkokkoscore \
-/usr/lib/x86_64-linux-gnu/libX11.so /home/cnewman/src/install/lib/libnetcdf.so /usr/lib/liblapack.so.3 /usr/lib/libblas.so.3</pre>
-
-
 h2. Building with clang/gfortran
 
 To be updated...
@@ -117,3 +87,35 @@ To build the doxygen generated documentation, change to the @doc@ directory, exe
 <pre>$ cmake .
 $ make doc</pre>
 The doxygen generated files will be located at @doc/html/index.html@.
+
+h1. DEPRECATED instructions for NEMESIS interface and GPU branch -- DEPRECATED
+
+h2. Building Tusas with full OpenMP support for CPU -- DEPRECATED
+
+The process described above builds Tusas with limited OpenMP support. The default is loop level parallelization. To build with OpenMP enabled residual and Jacobian fills, configure Tusas as follows:
+<pre>$ cmake -DTRILINOS_DIR=/Users/cnewman/src/trilinos-12.6.4-Source/GCC_6_2_0_MPI_OMP_OPT/ -DTUSAS_CXX_FLAGS=-DTUSAS_COLOR_CPU .</pre>
+Note that many tests will diff in this configuration, as the tests were generated with the default configuration.
+
+
+h2. Building Tusas with full OpenMP offloading support for GPU -- DEPRECATED
+
+Currently OpenMP offloading support for GPU is being tested on @guido.lanl.gov@. To build it is necessary to use the build script on guido.  This is due to cmake not knowing about multiple targets at this time.
+
+<pre>/usr/bin/mpicxx -v -DTUSAS_COLOR_GPU -flto -fopenmp -foffload=nvptx-none="-lm" \
+-I. -I/home/cnewman/src/trilinos-12.6.4-Source/GCC_7_2_0_MPI_OPT//include -I./mesh/include \
+-I./basis/include -I./preconditioner/include -I./timestep/include -I./input/include \
+-I./error_estimator/include -I./elem_color/include -I./post_process/include -I./periodic_bc/include \
+-I./projection/include -I../src/install/include \
+tusas.cpp basis/basis.cpp mesh/Mesh.C input/ReadInput.cpp elem_color/elem_color.cpp periodic_bc/periodic_bc.cpp \
+post_process/post_process.cpp error_estimator/error_estimator.cpp -o tusas.x \
+-L/home/cnewman/src/trilinos-12.6.4-Source/GCC_7_2_0_MPI_OPT//lib \
+-lnoxepetra -lnox -lstratimikos -lstratimikosbelos \
+-lstratimikosaztecoo -lstratimikosamesos -lstratimikosml -lstratimikosifpack -lifpack2-adapters -lifpack2 \
+-lnemesis -lexodus \
+-lbelosepetra -lbelos -lml -lifpack -lamesos -laztecoo -lisorropia \
+-lthyraepetra -lthyracore -lepetraext -ltpetraext -ltpetrainout -ltpetra \
+-ltpetraclassic -lzoltan -lepetra -lrtop \
+-lteuchosremainder -lteuchosnumerics -lteuchoscomm -lteuchosparameterlist -lteuchoscore \
+-lkokkoscore \
+/usr/lib/x86_64-linux-gnu/libX11.so /home/cnewman/src/install/lib/libnetcdf.so /usr/lib/liblapack.so.3 /usr/lib/libblas.so.3</pre>
+
