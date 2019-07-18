@@ -9,6 +9,8 @@ As you enter the CMake command to build the tusas executable, the path to your T
 pn1512687:~/work/tusas_git/build$ make</pre>
 If any mistakes are made with this CMake command, make sure to delete @CMakeCache.txt@, @CMakeFiles@, @Makefile@, and @cmake_install.cmake@, to be sure that the corrected commands may go through properly.
 
+h3. To do: add a list of cmake options
+
 h2. Building with clang/gfortran
 
 To be updated...
