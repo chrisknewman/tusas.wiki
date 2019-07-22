@@ -9,7 +9,7 @@ As you enter the CMake command to build the tusas executable, the path to your T
 pn1512687:~/work/tusas_git/build$ make</pre>
 If any mistakes are made with this CMake command, make sure to delete @CMakeCache.txt@, @CMakeFiles@, @Makefile@, and @cmake_install.cmake@, to be sure that the corrected commands may go through properly.
 
-h3. To do: add a list of cmake options
+h3. List of CMake options and macros
 
 There are several build options that can be passed to CMake via the @-D@ option:
 # @TRILINOS_DIR@ specifies the Trilinos build location. Mandatory. Ex: @-DTRILINOS_DIR:string=/Users/cnewman/src/trilinos-11.12.1-Source/GCC_4_9_2_MPI_OMP_OPT/@
