@@ -17,7 +17,7 @@ There are several build options that can be passed to CMake via the @-D@ option:
 Some common options are:
 
 * @-w@ turn off warnings for GCC.
-* @-DTUSAS_KOKKOS_PRINT_CONFIG@ specifies to print the Kokkos configuration at the beginning os a Tusas run.
+* @-DTUSAS_KOKKOS_PRINT_CONFIG@ specifies to print the Kokkos configuration at the beginning of a Tusas run.
 * @-DTUSAS_NEW_MUELU@ specifies to use the MueLu interface found in the Trilinos master branch. If utilizing a previous release version, do not use this.
 * @TUSAS_HAVE_MKL@ specifies to use MKL blas and lapack.
 * @TUSAS_NO_LAPACK@ do not compile Lapack code; ie disables the error estimator.
