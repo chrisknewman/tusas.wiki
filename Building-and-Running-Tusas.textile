@@ -14,7 +14,7 @@ h3. List of CMake options and macros
 There are several build options that can be passed to CMake via the @-D@ option:
 # @TRILINOS_DIR@ specifies the Trilinos build location. Mandatory. Ex: @-DTRILINOS_DIR:string=/Users/cnewman/src/trilinos-11.12.1-Source/GCC_4_9_2_MPI_OMP_OPT/@
 # @TUSAS_CXX_FLAGS@ specifies additional compilation flags. Ex: @-DTUSAS_CXX_FLAGS="-DTUSAS_KOKKOS_PRINT_CONFIG -DTUSAS_NEW_MUELU -w" 
-Some common options are:
+Some common options for @TUSAS_HAVE_CLAPACK@ are:
 
 * @-w@ turn off warnings for GCC.
 * @-DTUSAS_KOKKOS_PRINT_CONFIG@ specifies to print the Kokkos configuration at the beginning of a Tusas run.
