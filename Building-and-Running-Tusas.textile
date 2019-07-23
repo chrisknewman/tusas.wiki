@@ -61,9 +61,15 @@ h2. Additional runtime options
 
 There are three additional runtime options for Tusas.
 
+# @--writedecomp@ Particularly with slurm on HPC machines, the decomposition scripts spawned by Tusas do not get run properly.  This option writes the files @decompscript@ and @epuscript@ which can be used to manually decompose and join the mesh files respectively.
+# @--skipdecomp@ Assumes the decomposed mesh files already exist in @decomp/@; Tusas does not spawn the decomposition scripts. The workflow to employ these options 1 and 2 is as follows:
+<pre>
+$ ./tusas --input-file=tusas.xml --writedecomp
+$ bash decompscript
+$ ./tusas --input-file=tusas.xml --skipdecomp
+$ bash epuscript
+</pre>
 # @--restart@ Restart from the last output found in @decomp/results.*@. Assumes the identical simulation parameters as previous run.
-# @--writedecomp@ Particularly with slurm on HPC machines, the decomposition scripts spawned by Tusas do not get run properly.  This option writes the file @decompscript@ which can be used to manually decompose the mesh files.
-# @--skipdecomp@ Assumes the decomposed mesh files already exist in @decomp/@; Tusas does not spawn the decomposition scripts.
 
 h1. Testing Tusas
 
