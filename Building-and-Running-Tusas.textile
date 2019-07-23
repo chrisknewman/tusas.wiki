@@ -82,14 +82,14 @@ The build process outlined above configures the @ctest@ testing system.
 
 h2. Running Tests
 
-From within the @build@ directory, you can run the testing suite as follows
+It is recommended to run tests using 1 openmp thread; from within the @build@ directory, you can run the testing suite as follows:
 
-<pre>pn1512687:~/work/tusas_git/build$ ctest</pre>
+<pre>pn1512687:~/work/tusas_git/build$ OMP_NUM_THREADS=1 ctest</pre>
 
 Additionally, you may use these features of @ctest@ to specify certain conditions you may want.
-# <pre>$ ctest --rerun-failed</pre>
+# <pre>$ OMP_NUM_THREADS=1 ctest --rerun-failed</pre>
 This will show the results of only the tests that failed in the last execution of @ctest@
-# <pre>$ ctest -R MyTest</pre>This will show the results of only the tests that contain the phrase "MyTest" in their title.
+# <pre>$ OMP_NUM_THREADS=1 ctest -R MyTest</pre>This will show the results of only the tests that contain the phrase "MyTest" in their title.
 # <pre>$ ctest --help </pre> For more @ctest@ information.
 
 h3. [[Testing coverage]]
