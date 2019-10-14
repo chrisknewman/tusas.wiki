@@ -29,6 +29,13 @@ Ninja can be a little faster than make. Add the @-GNinja@ generator to the cmake
 <pre>pn1931313:~/work/tusas_git/VOTD_KOKKOS$ cmake -DTRILINOS_DIR:string=/Users/cnewman/src/Trilinos/VOTD_KOKKOS/ -DTUSAS_CXX_FLAGS="-DTUSAS_KOKKOS_PRINT_CONFIG -DTUSAS_NEW_MUELU -w" -GNinja ../
 pn1931313:~/work/tusas_git/VOTD_KOKKOS$ ninja</pre>
 
+Similar to make, use the following:
+<pre>pn1931313:~/work/tusas_git/VOTD_KOKKOS$ ninja clean
+pn1931313:~/work/tusas_git/VOTD_KOKKOS$ ninja -j 20
+</pre>
+
+See "https://ninja-build.org/manual.html":https://ninja-build.org/manual.html
+
 h2. Building with clang/gfortran
 
 To be updated...
