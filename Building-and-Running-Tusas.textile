@@ -23,6 +23,12 @@ Some common options for @TUSAS_CXX_FLAGS@ are:
 * @TUSAS_NO_LAPACK@ do not compile Lapack code; ie disables the error estimator.
 * @TUSAS_HAVE_CLAPACK@ use Clapack interface rather than standard lapack.
 
+h3. Building with Ninja
+
+Ninja can be a little faster than make.
+<pre>pn1931313:~/work/tusas_git/VOTD_KOKKOS$ cmake -DTRILINOS_DIR:string=/Users/cnewman/src/Trilinos/VOTD_KOKKOS/ -DTUSAS_CXX_FLAGS="-DTUSAS_KOKKOS_PRINT_CONFIG -DTUSAS_NEW_MUELU -w" -GNinja ../
+pn1931313:~/work/tusas_git/VOTD_KOKKOS$ ninja</pre>
+
 h2. Building with clang/gfortran
 
 To be updated...
