@@ -8,4 +8,4 @@
 
 [[Issues on LANL HPC Machines (or building with ACML or MKL)]]
 
-[[Building and running on Summitdev]]
+[[Building and running on Summit and Summitdev]]
