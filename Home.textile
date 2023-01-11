@@ -9,3 +9,7 @@
 [[Issues on LANL HPC Machines (or building with ACML or MKL)]]
 
 [[Building and running on Summit and Summitdev]]
+
+For questions and inquiries a mailing list is available for discussion: tusas-users@googlegroups.com
+
+Google / gmail users can sign in and click the "Join group" button. Otherwise send an email to: tusas-users+subscribe@googlegroups.com
