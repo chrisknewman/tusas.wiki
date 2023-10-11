@@ -1,6 +1,6 @@
 h2. CMake
 
-Trilinos requires at least version 3.27 of CMake, we have been successful using CMake 3.27.1. 
+Trilinos requires at least version 3.23.0 of CMake, we have been successful using CMake 3.27.1. 
 "http://www.cmake.org/cmake/resources/software.html":http://www.cmake.org/cmake/resources/software.html
 
 h2. MPI
