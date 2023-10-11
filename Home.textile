@@ -13,3 +13,5 @@
 For questions and inquiries a mailing list is available for discussion: "tusas-users@googlegroups.com":https://groups.google.com/g/tusas-users/
 
 Google / gmail users can sign in and click the "Join group" button. Otherwise send an email to: "tusas-users+subscribe@googlegroups.com":mailto:tusas-users+subscribe@googlegroups.com
+
+[[Citing Tusas]]
